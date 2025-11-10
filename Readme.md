@@ -35,3 +35,5 @@ cd iot-smart-home
 pip install -r requirements.txt
 python app.py
 
+<img width="1913" height="849" alt="image" src="https://github.com/user-attachments/assets/87ca0dbd-b064-4bec-ad3b-4ad6d2ec374b" />
+
