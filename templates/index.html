@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Home Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h2>IoT Smart Home Automation</h2>
+
+  <div class="section">
+    <h3>Device Controls</h3>
+    <p>Fan: {{ 'ON' if devices.fan else 'OFF' }}
+      <a href="/toggle/fan" class="btn">Toggle</a>
+    </p>
+    <p>Light: {{ 'ON' if devices.light else 'OFF' }}
+      <a href="/toggle/light" class="btn">Toggle</a>
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Sensor Data</h3>
+    <form action="/update" method="post">
+      <label>Temperature (°C): </label>
+      <input type="number" step="0.1" name="temperature" value="{{ devices.temperature }}">
+      <br>
+      <label>Humidity (%): </label>
+      <input type="number" step="0.1" name="humidity" value="{{ devices.humidity }}">
+      <br>
+      <button type="submit" class="btn">Update</button>
+    </form>
+  </div>
+
+  <footer>Prototype IoT Dashboard | Flask + HTML</footer>
+</body>
+</html>
